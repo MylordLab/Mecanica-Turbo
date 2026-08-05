@@ -394,16 +394,22 @@
         .logo img {
             height: var(--logo-height, 60px);
             width: auto;
-            border-radius: var(--radius-sm);
+            border-radius: 50%;
+            object-fit: cover;
         }
         
         .logo-text {
             font-family: var(--font-display);
-            font-size: 1.8rem;
+            font-size: 1.6rem;
             font-weight: 700;
-            color: var(--primary);
+            color: var(--gray-900);
             text-transform: uppercase;
             letter-spacing: 1px;
+            line-height: 1.1;
+        }
+        
+        .logo-accent {
+            color: var(--secondary);
         }
         
         .nav-menu {
@@ -1232,10 +1238,11 @@
         }
         
         .footer-brand .footer-logo {
-            max-width: 180px;
+            max-width: 120px;
             height: auto;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
             display: block;
+            border-radius: 50%;
         }
         
         .footer-brand .logo-text {
@@ -1552,10 +1559,10 @@
                         </a>
                     </div>
                     <div class="top-bar-right">
-                        <a href="#" class="social-icon" aria-label="Instagram">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
-                        <a href="#" class="social-icon" aria-label="Facebook">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
                             <i class="fab fa-facebook-f"></i>
                         </a>
                     </div>
@@ -1566,7 +1573,8 @@
             <div class="container">
                 <div class="nav-content">
                     <a href="#" class="logo">
-                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%23FF8F00'/%3E%3Cpath fill='%23FFFFFF' d='M507.73 109.1c-2.24-9.03-13.54-12.09-20.12-5.51l-74.36 74.36-67.88-11.31-11.31-67.88 74.36-74.36c6.62-6.62 3.43-17.9-5.66-20.16-47.59-11.74-99.36-1.49-136.49 35.66-31.71 31.71-43.78 77.21-34.64 119.4L33.16 251.31c-5.35 5.35-5.35 14.02 0 19.37l62.16 62.16c5.35 5.35 14.02 5.35 19.37 0l67.88-67.88c42.19 9.14 87.69-2.93 119.4-34.64 37.15-37.15 47.4-88.9 35.66-136.49zM179.44 250.5L93.5 164.56c-4.02-4.02-4.02-10.55 0-14.57l39.11-39.11 57.03 57.03-39.11 39.11c-4.02 4.02-10.55 4.02-14.57 0z'/%3E%3C/svg%3E" alt="Mecânica Turbo - Oficina Mecânica em São Gonçalo" width="60" height="60">
+                        <img src="https://static.vecteezy.com/system/resources/previews/008/326/086/non_2x/mechanic-tool-logo-icon-design-free-vector.jpg" alt="Mecânica Turbo - Oficina Mecânica em São Gonçalo" width="60" height="60">
+                        <span class="logo-text">Mecânica <span class="logo-accent">Turbo</span></span>
                     </a>
                     <ul class="nav-menu" id="nav-menu">
                         <li><a href="#inicio" class="nav-link active">Início</a></li>
@@ -1988,13 +1996,14 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%23FF8F00'/%3E%3Cpath fill='%23FFFFFF' d='M507.73 109.1c-2.24-9.03-13.54-12.09-20.12-5.51l-74.36 74.36-67.88-11.31-11.31-67.88 74.36-74.36c6.62-6.62 3.43-17.9-5.66-20.16-47.59-11.74-99.36-1.49-136.49 35.66-31.71 31.71-43.78 77.21-34.64 119.4L33.16 251.31c-5.35 5.35-5.35 14.02 0 19.37l62.16 62.16c5.35 5.35 14.02 5.35 19.37 0l67.88-67.88c42.19 9.14 87.69-2.93 119.4-34.64 37.15-37.15 47.4-88.9 35.66-136.49zM179.44 250.5L93.5 164.56c-4.02-4.02-4.02-10.55 0-14.57l39.11-39.11 57.03 57.03-39.11 39.11c-4.02 4.02-10.55 4.02-14.57 0z'/%3E%3C/svg%3E" alt="Mecânica Turbo" class="footer-logo">
+                    <img src="https://static.vecteezy.com/system/resources/previews/008/326/086/non_2x/mechanic-tool-logo-icon-design-free-vector.jpg" alt="Mecânica Turbo" class="footer-logo">
+                    <span class="logo-text">Mecânica <span class="logo-accent">Turbo</span></span>
                     <p>A melhor oficina mecânica de São Gonçalo! Serviços completos, equipe qualificada e atendimento de excelência. Seu carro merece o melhor cuidado!</p>
                     <div class="footer-social">
-                        <a href="#" aria-label="Instagram">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
-                        <a href="#" aria-label="Facebook">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
                             <i class="fab fa-facebook-f"></i>
                         </a>
                         <a href="#" aria-label="WhatsApp">
